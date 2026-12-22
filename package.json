@@ -1,0 +1,16 @@
+{
+  "name": "ksa-einvoice-toolkit",
+  "version": "1.0.0",
+  "description": "Saudi e-invoicing (ZATCA Fatoora) helpers: read and check e-invoice QR codes (TLV/Base64), find the Phase 2 integration wave and deadline, clean customer lists for import. No dependencies, no network.",
+  "main": "index.js",
+  "bin": { "ksa-einvoice": "cli.js" },
+  "files": ["index.js", "cli.js", "lib/", "README.md", "LICENSE", "NOTICE"],
+  "scripts": { "test": "node test/test.cjs && node test/examples.test.cjs" },
+  "keywords": ["zatca", "fatoora", "e-invoice", "saudi", "vat", "qr", "tlv", "einvoicing", "ksa"],
+  "author": "ART OF INTELLIGENCE (https://art-of-intelligence.web.app)",
+  "homepage": "https://github.com/aldahhasglobal-boop/ksa-einvoice-toolkit#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/aldahhasglobal-boop/ksa-einvoice-toolkit.git" },
+  "bugs": { "url": "https://github.com/aldahhasglobal-boop/ksa-einvoice-toolkit/issues" },
+  "license": "Apache-2.0",
+  "engines": { "node": ">=16" }
+}
