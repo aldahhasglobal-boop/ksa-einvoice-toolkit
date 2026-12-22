@@ -60,8 +60,8 @@ This library is free (Apache-2.0). If you need the QR reader **as a service** in
 | | This library | Apify actor |
 |---|---|---|
 | Where it runs | your code, your machine | hosted, nothing to install or maintain |
-| Input | one string at a time in your code | many QR texts per run via HTTP API or the Apify console |
-| Output | JS objects | dataset you can export as JSON, CSV or Excel |
+| Input | one QR string at a time in your code | many QR texts **or invoice images** (PNG/JPG URLs; the QR is found on the full page) per run, via HTTP API or the Apify console |
+| Output | JS objects | dataset you can export as JSON, CSV or Excel, plus a one-page check report (SUMMARY + REPORT.csv: bad VAT number shape, VAT not 15%, Phase 1 only, duplicates, unreadable) |
 | Automation | you build it | schedules, webhooks and ready connectors (n8n, Make, Zapier through Apify) |
 | Price | free | pay per result (about USD 2 per 1,000 decoded QR codes) plus Apify platform usage, no subscription |
 
@@ -107,6 +107,8 @@ npx ksa-einvoice qr ASTZhdik2LPYs9ipINmF2KvYp9mEINin2YTYqtis2KfYsdmK2KkCDzMwMDAw
 
 المكتبة مجانية (ترخيص Apache-2.0). وإن احتجت القارئ **كخدمة جاهزة** لمعالجة عدد كبير من الفواتير عبر واجهة HTTP، مع تصدير النتائج إلى JSON أو CSV أو Excel وجدولة تلقائية وربط مع n8n وMake وZapier، فاستخدم النسخة المدفوعة على Apify (الدفع لكل نتيجة، نحو دولارين لكل 1,000 رمز، دون اشتراك):
 https://apify.com/art-of-intelligence/saudi-einvoice-qr-reader
+
+النسخة على Apify تقرأ أيضاً **صور الفواتير مباشرة** (روابط PNG/JPG، وتجد الرمز في الصفحة كاملة) وتُخرج تقرير فحص من صفحة واحدة: صيغة الرقم الضريبي، ضريبة لا تساوي 15%، رموز المرحلة الأولى، التكرار، والصور غير المقروءة.
 
 الأدوات المجانية على الإنترنت لفاتورة واحدة: https://art-of-intelligence.web.app/ar/tools
 
